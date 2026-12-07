@@ -36,7 +36,22 @@ for (const page of pages) {
   assert(!canonicals.has(canonical), `Duplicate canonical: ${page.path}`); canonicals.add(canonical);
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   assert(schemas.some(schema => schema['@type'] === page.kind), `Missing structured data: ${page.path}`);
-  if (page.path !== '/') assert(schemas.some(schema => schema['@type'] === 'BreadcrumbList'), `Missing breadcrumb schema: ${page.path}`);
+  if (page.path === '/') {
+    assert.equal(getMeta('og:title'), decode(title), 'Homepage search and sharing titles differ');
+    assert.equal(getMeta('og:description'), description, 'Homepage search and sharing descriptions differ');
+    const website = schemas.find(schema => schema['@type'] === 'WebSite');
+    const collection = schemas.find(schema => schema['@type'] === 'CollectionPage');
+    assert.equal(website?.url, canonical, 'Homepage WebSite URL differs from canonical');
+    assert.equal(collection.isPartOf?.['@id'], website['@id'], 'Homepage collection does not reference its WebSite');
+    for (const item of collection.mainEntity.itemListElement) {
+      assert(html.includes(`href="${item.url.slice(site.length)}"`), `Homepage topic is unavailable in initial HTML: ${item.name}`);
+    }
+    for (const href of ['/docs/role-and-competency/', '/docs/knowledge-map/#route-beginner', '/docs/capstone-project/', '/docs/delivery-templates/', '/templates/industry-labs.xlsx']) {
+      assert(html.includes(`href="${href}"`), `Missing homepage entry in initial HTML: ${href}`);
+    }
+  } else {
+    assert(schemas.some(schema => schema['@type'] === 'BreadcrumbList'), `Missing breadcrumb schema: ${page.path}`);
+  }
   for (const [, image] of html.matchAll(/(<img\b[^>]*>)/g)) assert(attr(image, 'alt'), `Missing image alt: ${page.path}`);
   if (page.doc) {
     assert(html.includes('keyword-tags'), `Missing visible keyword navigation: ${page.path}`);

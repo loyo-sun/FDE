@@ -3,7 +3,7 @@ import sharp from 'sharp';
 import matter from 'gray-matter';
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const docs=fs.readdirSync('content/docs').filter(f=>f.endsWith('.mdx')).map(file=>matter(fs.readFileSync(`content/docs/${file}`,'utf8')).data);
-const images=[{slug:'site',title:'FDE 学习与实战知识库',description:'从客户问题出发，构建软件与 AI 系统，交付可验证的业务价值。'},...docs];
+const images=[{slug:'site',title:'FDE 前沿部署工程师学习指南',description:'学习路线、AI 项目交付、行业案例与 Excel 模板'},...docs];
 fs.mkdirSync('public/social',{recursive:true});
 for(const doc of images){
  const titleLines=[doc.title.slice(0,17),doc.title.slice(17,34)].filter(Boolean);

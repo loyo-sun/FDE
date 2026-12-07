@@ -1,7 +1,7 @@
 [
   {
     "file": "/social/site.png",
-    "title": "FDE 学习与实战知识库",
+    "title": "FDE 前沿部署工程师学习指南",
     "source": "fde.loyo.work",
     "generator": "scripts/build-social-images.mjs",
     "createdAt": "2026-10-14"
