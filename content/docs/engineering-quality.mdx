@@ -4,7 +4,7 @@ description: 用自动检查与评审控制变更质量。
 slug: engineering-quality
 category: engineering
 order: 303
-updatedAt: "2026-10-14"
+updatedAt: "2026-12-07"
 status: guide
 tags: [自动化测试, 代码审查, CI/CD]
 aiIndex: true
@@ -50,6 +50,10 @@ AI 行为增加固定评测集回归，保存模型、提示词、索引与样�
 ## 练习与完成标准
 
 故意移除一处租户检查，确认至少一个权限用例失败；故意让模型超时，确认降级用例失败或通过都符合设计。交付自动化结果与人工验证范围。工作流配置的具体语法查阅 [GitHub Actions 官方文档](https://docs.github.com/en/actions/get-started/understand-github-actions)。
+
+## 从原型到生产的质量证据
+
+将原型跑通的路径冻结为最小回归集，包含正常任务、输入不完整、上游不可用和权限拒绝。每次交付记录运行环境、输入数据版本、配置和测试结果。将持续集成中的自动结果与现场业务验收分别保留；一项更改若涉及迁移，应提供升级前后对账和从上一个可用版本恢复的演练。请一位没有参与实现的同学重跑关键步骤，出现分歧时补全说明或修正配置。
 
 ## 参考阅读与使用边界
 

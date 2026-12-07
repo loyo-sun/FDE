@@ -4,7 +4,7 @@ description: 从问题访谈到上线复盘，完成一个可评审的示范项�
 slug: capstone-project
 category: practice
 order: 900
-updatedAt: "2026-10-14"
+updatedAt: "2026-12-07"
 status: guide
 tags: [FDE实战, 工单助手, 项目练习]
 aiIndex: true
@@ -33,7 +33,7 @@ searchIndex: true
 | 上线准备 | 灰度、告警与恢复演练 | 发布检查和移交草案 |
 | 复盘 | 价值假设、限制与复用 | 决策、失败样本和后续计划 |
 
-## 可下载的练习起点
+## 练习数据与离线演示
 
 - [合成工单与资料](/examples/ticket-fixtures.json)：包括两个租户、版本与受限资料。
 - [评测种子集](/examples/evaluation-seed.json)：20 个正常、无答案、越权、注入和版本问题。
@@ -60,6 +60,10 @@ python3 offline-retrieval.py
 ## 进阶任务
 
 接入真实身份和持久化服务后重测资源授权；替换关键词检索后评估召回；接入模型后新增事实支持、引用准确与成本记录；增加写工具前补批准、幂等和恢复。全过程使用[项目模板](/docs/delivery-templates/)保存证据。
+
+## 行业进阶作业
+
+完成工单项目后，到[行业实战练习](/docs/cases-and-toolkit/#行业实战练习)任选一个领域。提交一页问题定义、至少五个版本化样本、适用边界、一次人工接管证据和一项可复用资产。让领域角色复核一项最严重的失败和对应的停止条件，再比较两个项目可以共享的接口或评测字段。课堂作业使用合成数据。
 
 ## 参考阅读与使用边界
 

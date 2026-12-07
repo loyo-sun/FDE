@@ -54,7 +54,7 @@ RPO 表示可接受的数据丢失窗口，RTO 表示恢复时间目标。合成
 
 ## 练习
 
-用[上线检查](/templates/release-checklist.md)设计索引升级，演练失败恢复，并给出数据对账结果。未完成演练的项目如实标记待验证。
+用[上线检查](/templates/release-checklist.xlsx)设计索引升级，演练失败恢复，并给出数据对账结果。未完成演练的项目如实标记待验证。
 
 
 运行中同时核对[性能、容量与单任务成本](/docs/performance-cost/)；服务停止或替换时执行[退出与数据善后](/docs/solution-exit/)。

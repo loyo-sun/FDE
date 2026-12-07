@@ -4,7 +4,7 @@ description: 识别提示注入、数据泄露和工具滥用的攻击面。
 slug: ai-threat-modeling
 category: security
 order: 703
-updatedAt: "2026-10-14"
+updatedAt: "2026-12-07"
 status: guide
 tags: [威胁建模, 提示注入, AI安全]
 aiIndex: true
@@ -45,7 +45,13 @@ searchIndex: true
 
 ## 练习与完成标准
 
-提交至少六条威胁路径及控制证据，使用[上线检查模板](/templates/release-checklist.md)记录阻断项。风险背景与定义参见 [OWASP Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)，本表是针对合成项目的工程设计。
+提交至少六条威胁路径及控制证据，使用[上线检查模板](/templates/release-checklist.xlsx)记录阻断项。风险背景与定义参见 [OWASP Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)，本表是针对合成项目的工程设计。
+
+## 防护证据与上线准入
+
+为每项资源或动作写一条可核对的防护断言，列出执行控制的位置、失败时的默认行为、记录字段和复查人。例如，资料访问由资源授权判断，拒绝事件应记录资源范围、角色、时间与规则版本。审批记录需绑定动作和对象版本；返回内容不能改变已批准的权限。演练后对照最终状态和日志，确认用户还能通过人工流程完成任务。
+
+**练习。** 让评审者分别扮演操作员、审批人和运行人员。提供三项证据：身份失效后的拒绝记录、控制触发后的人工接管记录、回退后的复核记录。将结果填进[上线检查工作簿](/templates/release-checklist.xlsx)。阻断项由明确的责任人确认关闭后再扩大。
 
 ## 参考阅读与使用边界
 

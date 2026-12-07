@@ -17,13 +17,13 @@
 
 | 模板 | 使用时机 | 最少应回答的问题 |
 | --- | --- | --- |
-| [一页问题定义](/templates/problem-brief.md) | 启动前 | 为谁解决什么、证据是什么、排除什么 |
-| [架构决策 ADR](/templates/architecture-decision.md) | 关键设计 | 选项、证据、代价与重审条件 |
-| [原型实验记录](/templates/experiment-record.md) | 技术验证 | 假设、对照、停止条件与结论 |
-| [指标与评测计划](/templates/evaluation-plan.md) | 试点前 | 分母、样本、阈值、评分与版本 |
-| [上线检查清单](/templates/release-checklist.md) | 发布前 | 权限、降级、回退和责任是否验证 |
-| [验收移交记录](/templates/handover.md) | 交接时 | 谁接手、能否恢复、遗留如何关闭 |
-| [故障复盘](/templates/incident-review.md) | 恢复后 | 影响、时间线、根因、改进与复测 |
+| [一页问题定义](/templates/problem-brief.xlsx) | 启动前 | 为谁解决什么、证据是什么、排除什么 |
+| [架构决策 ADR](/templates/architecture-decision.xlsx) | 关键设计 | 选项、证据、代价与重审条件 |
+| [原型实验记录](/templates/experiment-record.xlsx) | 技术验证 | 假设、对照、停止条件与结论 |
+| [指标与评测计划](/templates/evaluation-plan.xlsx) | 试点前 | 分母、样本、阈值、评分与版本 |
+| [上线检查清单](/templates/release-checklist.xlsx) | 发布前 | 权限、降级、回退和责任是否验证 |
+| [验收移交记录](/templates/handover.xlsx) | 交接时 | 谁接手、能否恢复、遗留如何关闭 |
+| [故障复盘](/templates/incident-review.xlsx) | 恢复后 | 影响、时间线、根因、改进与复测 |
 
 ## 示例：评测证据如何填写
 
@@ -47,6 +47,20 @@
 审查模板是否帮助做决定：缺少负责人意味着无人承接；没有失败门槛意味着不能阻断；没有证据意味着无法复核。项目结束后删除无用字段、增加实际遗漏的判断，但保留历史版本以解释当时的决定。
 
 下一步阅读[知识治理](/docs/knowledge-governance/)与[端到端实战](/docs/capstone-project/)。
+
+## 行业练习与进阶工作簿
+
+工作簿保存为可编辑的 Excel 文件。蓝色区域用于填写记录或调整合成参数。练习中的组织、数据和阈值均为教学示例，按自己的项目证据和批准条件填写。
+
+| 工作簿 | 用途 |
+| --- | --- |
+| [行业实战](/templates/industry-labs.xlsx) | 制造、金融、医疗文书和政务材料预检的合成样本、评审与交接 |
+| [评测共创](/templates/eval-co-design.xlsx) | 从访谈证据到样本、评分与回归 |
+| [试点经济性](/templates/pilot-economics.xlsx) | 输入采用率、复核时间、成本与评估窗口，比较三种情形 |
+| [阶段与依赖](/templates/delivery-gates.xlsx) | 六阶段关口、并行依赖与批准证据 |
+| [产品发现与路线图](/templates/product-discovery.xlsx) | 合并跨客户证据、记录方案取舍和上线后复访 |
+| [交付能力评分](/templates/competency-rubric.xlsx) | 结构化项目练习、证据锚点和成长计划 |
+| [逐份资料来源对照](/templates/source-crosswalk.xlsx) | 查看 29 份 Markdown、配对 PDF 和站内采用去向 |
 
 ## 参考阅读与使用边界
 

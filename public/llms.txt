@@ -49,6 +49,6 @@ Canonical: https://fde.loyo.work/
 - [方案复用与规模化交付](/docs/reusable-solutions/) — 基础指南：将一次性实现沉淀为可配置、可维护的复用方案。
 - [上线价值复核与持续采用](/docs/value-realization/) — 基础指南：持续核对业务收益、采用情况、复核负担与运行成本。
 - [端到端实战项目](/docs/capstone-project/) — 基础指南：从问题访谈到上线复盘，完成一个可评审的示范项目。
-- [案例沉淀与工具管理](/docs/cases-and-toolkit/) — 基础指南：说明案例记录方法与工具准入标准，真实案例逐步补充。
+- [案例沉淀与工具管理](/docs/cases-and-toolkit/) — 基础指南：练习制造、金融、医疗和政务场景，理解交付、验收与工具选型。
 - [项目交付模板目录](/docs/delivery-templates/) — 基础指南：规划问题定义、架构决策、评测、上线和复盘模板。
 - [知识库治理与文档标准](/docs/knowledge-governance/) — 基础指南：区分大纲、概念指南和操作手册，维护内容状态与证据。
