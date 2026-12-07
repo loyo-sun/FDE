@@ -552,3 +552,5 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cyan-dark); out
 
 .framework-matrix.is-compact .framework-process { padding: 10px 8px; }
 .framework-matrix.is-compact .framework-process > span { display: none; }
+
+.problem-brief-page { max-width: 940px; padding-top: 28px; }

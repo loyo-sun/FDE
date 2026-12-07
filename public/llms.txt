@@ -10,7 +10,7 @@ Canonical: https://fde.loyo.work/
 - [FDE 岗位与能力模型](/docs/role-and-competency/) — 基础指南：理解 Forward Deployed Engineer 的责任、工程能力与协作边界。
 - [工程基础与开发环境](/docs/engineering-foundations/) — 基础指南：补齐编程、系统、网络、Git 与调试的基础。
 - [学习路线与能力评估](/docs/training-and-certification/) — 基础指南：用项目产出检验从入门到独立负责项目的成长。
-- [客户访谈与问题定义](/docs/business-discovery/) — 基础指南：把模糊诉求拆成用户、场景、问题与约束。
+- [客户访谈与问题定义](/docs/business-discovery/) — 基础指南：用真实任务访谈和记录核对，把模糊诉求写成可验证的一页问题定义。
 - [业务流程与用户研究](/docs/workflow-mapping/) — 基础指南：找出真实工作流中的瓶颈、例外与人工判断。
 - [场景筛选与范围界定](/docs/use-case-prioritization/) — 基础指南：按价值、可行性、数据准备度和风险选择首个场景。
 - [价值假设与成功指标](/docs/success-metrics/) — 基础指南：把业务目标转成可测量的基线、目标和验收证据。
